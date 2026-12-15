@@ -25,9 +25,10 @@ declare module '@apiverve/wordrhymes' {
 
 
   interface RhymingWordsData {
-      word:       null | string;
-      rhymeCount: number | null;
-      rhymes:     (null | string)[];
+      word:        null | string;
+      rhymeCount:  number | null;
+      totalRhymes: number | null;
+      rhymes:      (null | string)[];
   }
 
   export default class wordrhymesWrapper {

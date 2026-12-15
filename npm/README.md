@@ -124,17 +124,18 @@ async function makeRequest() {
   "data": {
     "word": "blue",
     "rhymeCount": 10,
+    "totalRhymes": 477,
     "rhymes": [
-      "deblois",
-      "ballou",
-      "bellew",
-      "carilou",
-      "chaloux",
-      "clue",
       "flew",
-      "flu",
-      "flue",
-      "glew"
+      "crew",
+      "do",
+      "drew",
+      "due",
+      "few",
+      "grew",
+      "into",
+      "knew",
+      "new"
     ]
   }
 }
