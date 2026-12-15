@@ -38,6 +38,9 @@ namespace APIVerve.API.RhymingWords
         [JsonProperty("rhymeCount")]
         public long? RhymeCount { get; set; }
 
+        [JsonProperty("totalRhymes")]
+        public long? TotalRhymes { get; set; }
+
         [JsonProperty("rhymes")]
         public string[] Rhymes { get; set; }
     }
