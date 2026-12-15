@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_wordrhymes: ^1.2.7
+  apiverve_wordrhymes: ^1.2.8
 ```
 
 Then run:
@@ -55,17 +55,18 @@ void main() async {
   "data": {
     "word": "blue",
     "rhymeCount": 10,
+    "totalRhymes": 477,
     "rhymes": [
-      "deblois",
-      "ballou",
-      "bellew",
-      "carilou",
-      "chaloux",
-      "clue",
       "flew",
-      "flu",
-      "flue",
-      "glew"
+      "crew",
+      "do",
+      "drew",
+      "due",
+      "few",
+      "grew",
+      "into",
+      "knew",
+      "new"
     ]
   }
 }

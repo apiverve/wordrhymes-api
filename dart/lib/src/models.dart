@@ -58,17 +58,20 @@ class PremiumInfo {
 class WordrhymesData {
   String? word;
   num? rhymeCount;
+  num? totalRhymes;
   List<String>? rhymes;
 
   WordrhymesData({
     this.word,
     this.rhymeCount,
+    this.totalRhymes,
     this.rhymes,
   });
 
   factory WordrhymesData.fromJson(Map<String, dynamic> json) => WordrhymesData(
       word: json['word'],
       rhymeCount: json['rhymeCount'],
+      totalRhymes: json['totalRhymes'],
       rhymes: (json['rhymes'] as List?)?.cast<String>(),
     );
 }
